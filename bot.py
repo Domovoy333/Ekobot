@@ -1,6 +1,6 @@
 import telebot
 
-bot = telebot.TeleBot ("8317031236:AAH38mn6yoddV89F9KhzCZZPBUesfjfrYNw")
+bot = telebot.TeleBot ("tocen")
 
 @bot.message_handler(commands = ["start"])
 def start(message):
